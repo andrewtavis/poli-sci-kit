@@ -6,6 +6,10 @@ poli-sci-kit tries to follow [semantic versioning](https://semver.org/), a MAJOR
 - MINOR version when we add functionality in a backwards compatible manner
 - PATCH version when we make backwards compatible bug fixes
 
+## poli-sci-kit v2.0.9
+
+- Production, development and sub dependencies were updated.
+
 ## poli-sci-kit 2.0.8
 
 - Production, development and sub dependencies were updated.
